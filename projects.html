@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0c13">
   <title>Projects | Karthik N N</title>
-  <meta name="description" content="Engineering case studies and public code by Karthik N N: multimodal driver monitoring, drowsiness annotation, and embedded motor control.">
+  <meta name="description" content="Engineering case studies and public code by Karthik N N: vision-language models, retrieval-grounded drowsiness assessment, and predictive motor control.">
   <link rel="canonical" href="https://karthiknn97.github.io/projects.html">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -46,30 +46,31 @@
         <span class="project-badge" aria-hidden="true">01</span>
         <div>
           <p class="eyebrow">Automotive AI</p>
-          <h2 id="driver-title">Multimodal driver monitoring</h2>
+          <h2 id="driver-title">Vision-language models for driver monitoring</h2>
         </div>
       </div>
       <div class="case-content">
         <div class="prose">
-          <p>I engineered fatigue features from driver-monitoring signals and trained a multilayer perceptron (MLP) to classify six Karolinska Sleepiness Scale (KSS) classes. Separately, I built a model that combined facial video with numerical fatigue features to estimate drowsiness.</p>
-          <ul class="tags" role="list"><li>Python</li><li>PyTorch</li><li>Spatiotemporal CNN</li><li>MLP</li></ul>
+          <p>I fine-tuned vision-language models with LoRA on driver video. I designed a single model to describe observations, identify when events occur, explain its assessment, and predict a Karolinska Sleepiness Scale (KSS) class.</p>
+          <p>I compared how well different models located events in video and defined a reward for a proposed reinforcement-learning refinement of the supervised baseline.</p>
+          <ul class="tags" role="list"><li>Python</li><li>PyTorch</li><li>Vision-language models</li><li>LoRA</li><li>Supervised fine-tuning</li></ul>
         </div>
         <aside class="panel outcome" aria-label="Classifier output">
           <strong class="accent-text">6</strong>
-          <p>KSS classes predicted by the feature-based classifier</p>
+          <p>KSS drowsiness classes used for prediction</p>
         </aside>
       </div>
       <div class="panel workflow">
-        <h3>Multimodal workflow</h3>
+        <h3>Video assessment workflow</h3>
         <ol class="steps" role="list">
-          <li><span>01 / Inputs</span>Facial video and numerical fatigue features</li>
-          <li><span>02 / Modeling</span>Spatiotemporal CNN and MLP</li>
-          <li><span>03 / Output</span>Driver drowsiness estimate</li>
+          <li><span>01 / Inputs</span>Driver video</li>
+          <li><span>02 / Modeling</span>Vision-language model fine-tuned with LoRA</li>
+          <li><span>03 / Output</span>Observations, event timing, reasoning, and a KSS estimate</li>
         </ol>
       </div>
       <details class="project-note">
-        <summary>How the two models differ</summary>
-        <p>The six-class MLP uses engineered numerical features. The second model also uses facial video so it can learn from changes across frames as well as numerical inputs.</p>
+        <summary>Earlier approaches: numerical features and video</summary>
+        <p>I developed a classifier using engineered fatigue features and a separate spatiotemporal CNN plus MLP that combined facial video with numerical inputs. The vision-language model addresses additional tasks such as describing observations and identifying when events occur.</p>
       </details>
     </section>
 
@@ -78,24 +79,24 @@
         <span class="project-badge" aria-hidden="true">02</span>
         <div>
           <p class="eyebrow">ML tooling</p>
-          <h2 id="annotation-title">Automated drowsiness annotation</h2>
+          <h2 id="annotation-title">Drowsiness assessment &amp; auto-annotation</h2>
         </div>
       </div>
       <div class="prose">
-        <p>I built a large language model (LLM) pipeline that used retrieval-augmented generation to classify drowsiness from numerical eye and blink features and explain its assessments. I also developed a vision-language annotation pipeline and fine-tuned models with LoRA.</p>
-        <ul class="tags" role="list"><li>RAG</li><li>Vision-language models</li><li>LoRA</li></ul>
+        <p>I built a retrieval-augmented generation (RAG) pipeline that estimated KSS drowsiness classes from eye and blink features. To ground its explanations, the system retrieved relevant research on eyelid closure, blink dynamics, and microsleep. I evaluated the contribution of retrieval by comparing results with and without it.</p>
+        <ul class="tags" role="list"><li>RAG</li><li>Literature retrieval</li><li>Eye tracking</li><li>Auto-annotation</li></ul>
       </div>
       <div class="panel workflow">
-        <h3>Numerical annotation workflow</h3>
+        <h3>Retrieval-grounded assessment workflow</h3>
         <ol class="steps" role="list">
           <li><span>01 / Inputs</span>Numerical eye and blink features</li>
-          <li><span>02 / Modeling</span>LLM with retrieval-augmented generation</li>
-          <li><span>03 / Output</span>Drowsiness class and explanation</li>
+          <li><span>02 / Retrieval</span>Relevant evidence from fatigue research</li>
+          <li><span>03 / Output</span>KSS drowsiness class and an explanation</li>
         </ol>
       </div>
       <details class="project-note">
-        <summary>Why annotation is a separate project</summary>
-        <p>The annotation pipelines generate labels to support dataset development. The driver-monitoring models estimate drowsiness from driver inputs. Those are different jobs, even when both use KSS classes.</p>
+        <summary>How blink signals support annotation</summary>
+        <p>In a separate workflow, I used blink-detector outputs to generate observation labels for video windows. I also built tools for annotating KSS scores and the timing of events.</p>
       </details>
     </section>
 
@@ -104,13 +105,14 @@
         <span class="project-badge" aria-hidden="true">03</span>
         <div>
           <p class="eyebrow">Embedded control</p>
-          <h2 id="motor-title">Efficient motor control</h2>
+          <h2 id="motor-title">Predictive control &amp; motor optimization</h2>
         </div>
       </div>
       <div class="case-content">
         <div class="prose">
-          <p>I implemented field-oriented control (FOC) for a permanent-magnet synchronous motor (PMSM) platform and optimized voltage-to-frequency (V/f) control for a separate induction motor platform. I developed controllers in MATLAB/Simulink and validated control algorithms on TI C2000 hardware.</p>
-          <ul class="tags" role="list"><li>MATLAB</li><li>Simulink</li><li>Simscape</li><li>TI C2000</li></ul>
+          <p>I formulated permanent-magnet synchronous motor (PMSM) control as a receding-horizon optimization problem and built a model predictive controller (MPC). I evaluated tracking and harmonic distortion against a field-oriented control (FOC) baseline.</p>
+          <p>In separate projects, I implemented FOC to reduce PMSM power consumption and tuned voltage-to-frequency (V/f) control to reduce induction motor vibration. I validated control algorithms on TI C2000 hardware.</p>
+          <ul class="tags" role="list"><li>MATLAB</li><li>Simulink</li><li>MPC</li><li>FOC</li><li>TI C2000</li></ul>
         </div>
         <aside class="panel outcome" aria-label="Motor-control results">
           <strong class="accent-text">52%</strong><p>Lower power consumption on the PMSM platform</p>
@@ -121,7 +123,7 @@
         <h3>Controls development workflow</h3>
         <ol class="steps" role="list">
           <li><span>01 / Model</span>Represent the motor and plant in simulation</li>
-          <li><span>02 / Design</span>Choose and tune control for the platform</li>
+          <li><span>02 / Design</span>Optimize the control strategy for the platform</li>
           <li><span>03 / Validate</span>Test control algorithms on embedded hardware</li>
         </ol>
       </div>
