@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b1019">
+  <meta name="theme-color" content="#0b0c13">
   <title>Karthik N N | AI/ML &amp; Controls Engineer</title>
   <meta name="description" content="Karthik N N, senior AI/ML engineer in Bengaluru working on automotive driver monitoring, multimodal learning, and embedded motor control.">
   <meta property="og:type" content="website">
@@ -17,177 +17,139 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" id="top">
     <div class="shell header-layout">
-      <a class="brand" href="#top" aria-label="Karthik N N, top of page">
-        <span class="monogram" aria-hidden="true">KN</span>
-        <span>Portfolio</span>
-      </a>
+      <a class="brand" href="index.html" aria-current="page" aria-label="Karthik N N, home">Karthik<span aria-hidden="true">.</span></a>
       <nav aria-label="Main navigation">
         <ul class="nav-list" role="list">
-          <li><a href="#work">Work</a></li>
-          <li><a href="#code">GitHub projects</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="about.html">About</a></li>
         </ul>
       </nav>
+      <div class="social-links">
+        <a href="https://github.com/karthiknn97">GitHub <span aria-hidden="true">&nearr;</span></a>
+        <a href="https://www.linkedin.com/in/karthik-n-n/">LinkedIn <span aria-hidden="true">&nearr;</span></a>
+      </div>
     </div>
   </header>
 
-  <main id="main" tabindex="-1">
-    <div class="shell">
-      <section class="hero" aria-labelledby="name">
-        <div>
-          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Bengaluru, India</p>
-          <h1 id="name">Karthik N N<span>.</span></h1>
-          <p class="hero-role">Senior AI/ML Engineer <span aria-hidden="true">/</span> Controls Engineer</p>
-          <p class="hero-summary">I build driver-monitoring models that turn video and sensor signals into drowsiness estimates. Before that, I designed and tested motor controllers on embedded hardware.</p>
-          <div class="actions">
-            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">&darr;</span></a>
-            <a class="button" href="https://github.com/karthiknn97">GitHub profile <span aria-hidden="true">&nearr;</span></a>
-          </div>
-        </div>
-        <figure class="signal" aria-hidden="true">
-          <div class="signal-label"><span>Signals to decisions</span><span>01 / 03</span></div>
-          <div class="signal-plot">
-            <svg viewBox="0 0 400 170" focusable="false">
-              <defs>
-                <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-                  <path d="M 20 0 H 0 V 20" fill="none" stroke="#75a3b2" stroke-opacity=".22"/>
-                </pattern>
-                <linearGradient id="trace" x2="1" y2="0">
-                  <stop stop-color="#809aff"/>
-                  <stop offset="1" stop-color="#77f3cc"/>
-                </linearGradient>
-              </defs>
-              <rect width="400" height="170" fill="url(#grid)"/>
-              <path d="M0 94 H400 M134 0 V170 M267 0 V170" stroke="#7392a2" stroke-opacity=".42" stroke-dasharray="4 5"/>
-              <path d="M0 104 C14 104 21 75 37 74 S58 112 74 111 S90 79 105 85 S121 120 135 118 S151 43 171 43 S190 130 210 130 S227 86 244 86 S256 109 268 104 S277 62 294 62 S312 100 328 100 S345 34 365 34 S385 77 400 77" fill="none" stroke="url(#trace)" stroke-width="3" vector-effect="non-scaling-stroke"/>
-              <circle cx="171" cy="43" r="5" fill="#141e2e" stroke="#b0bfff" stroke-width="2"/>
-              <circle cx="365" cy="34" r="5" fill="#141e2e" stroke="#77f3cc" stroke-width="2"/>
-            </svg>
-          </div>
-          <figcaption class="signal-stages">
-            <span><b>01</b> Sense</span>
-            <span><b>02</b> Model</span>
-            <span><b>03</b> Validate</span>
-          </figcaption>
-        </figure>
-      </section>
-
-      <dl class="metrics" aria-label="Selected engineering outcomes">
-        <div><dt>Driver drowsiness levels classified</dt><dd>6</dd></div>
-        <div><dt>Lower power on a PMSM washing machine platform</dt><dd>52%</dd></div>
-        <div><dt>Less vibration on an induction motor platform</dt><dd>32%</dd></div>
-      </dl>
-
-      <section class="section" id="work" aria-labelledby="work-title">
-        <div class="section-heading">
-          <p class="eyebrow">01 / Professional work</p>
-          <h2 id="work-title">Selected engineering work</h2>
-        </div>
-        <div class="cards">
-          <article class="card">
-            <p class="card-label">Automotive AI</p>
-            <h3>Multimodal driver monitoring</h3>
-            <p>Engineered fatigue features from driver-monitoring signals and trained an MLP to predict six Karolinska Sleepiness Scale (KSS) classes. Built a separate video-plus-signal model using a spatiotemporal CNN and MLP.</p>
-            <ul class="tags" role="list"><li>Python</li><li>PyTorch</li><li>Computer vision</li></ul>
-          </article>
-          <article class="card">
-            <p class="card-label">ML tooling</p>
-            <h3>Automated drowsiness annotation</h3>
-            <p>Built an LLM pipeline with retrieval-augmented generation to classify drowsiness from eye and blink features and explain its assessments. Developed a vision-language annotation pipeline and fine-tuned models with LoRA.</p>
-            <ul class="tags" role="list"><li>RAG</li><li>Vision-language models</li><li>LoRA</li></ul>
-          </article>
-          <article class="card">
-            <p class="card-label">Embedded control</p>
-            <h3>Efficient motor control</h3>
-            <p>Implemented field-oriented control for a permanent-magnet synchronous motor (PMSM) platform, cutting power consumption by 52%. Used V/f control on a separate induction motor platform to reduce vibration by 32%.</p>
-            <ul class="tags" role="list"><li>Simulink</li><li>FOC / MPC</li><li>TI C2000</li></ul>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="code" aria-labelledby="code-title">
-        <div class="section-heading section-heading-split">
-          <div>
-            <p class="eyebrow">02 / Public repositories</p>
-            <h2 id="code-title">GitHub projects</h2>
-          </div>
-          <a class="text-link" href="https://github.com/karthiknn97?tab=repositories">All repositories <span aria-hidden="true">&nearr;</span></a>
-        </div>
-        <div class="cards">
-          <article class="card repo">
-            <p class="card-label">MATLAB</p>
-            <h3><a href="https://github.com/karthiknn97/Fuzzy-Logic-in-MATLAB-without-toolbox">Fuzzy logic without a toolbox <span aria-hidden="true">&nearr;</span></a></h3>
-            <p>Mamdani and Sugeno inference in MATLAB, with membership functions, lookup-table generation, and a motor-control example.</p>
-          </article>
-          <article class="card repo">
-            <p class="card-label">Embedded systems</p>
-            <h3><a href="https://github.com/karthiknn97/LPC2129-projects">LPC2129 projects <span aria-hidden="true">&nearr;</span></a></h3>
-            <p>Microcontroller examples covering peripherals and protocols such as ADC, PWM, UART, SPI, I2C, and CAN.</p>
-          </article>
-          <article class="card repo">
-            <p class="card-label">Python</p>
-            <h3><a href="https://github.com/karthiknn97/Intelligent-Home-Assistence-System">Home assistance prototype <span aria-hidden="true">&nearr;</span></a></h3>
-            <p>An early Python project exploring speech-to-text, optical character recognition, and audio output for a home assistant.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="experience" aria-labelledby="experience-title">
-        <div class="section-heading">
-          <p class="eyebrow">03 / Background</p>
-          <h2 id="experience-title">Experience</h2>
-        </div>
-        <ol class="timeline" role="list">
-          <li>
-            <p class="card-label"><time datetime="2023-03">Mar 2023</time> &ndash; Present</p>
-            <div>
-              <h3>Senior AI/ML Engineer</h3>
-              <p class="organization">Mercedes-Benz Research and Development India</p>
-              <p>Develop driver drowsiness models, automated annotation pipelines, and MATLAB validation tools. Built a wavelet- and LSTM-based blink detector and automated testing and KPI reporting.</p>
-            </div>
-          </li>
-          <li>
-            <p class="card-label"><time datetime="2018-11">Nov 2018</time> &ndash; <time datetime="2023-03">Mar 2023</time></p>
-            <div>
-              <h3>Senior Model-Based Design Engineer</h3>
-              <p class="organization">Tata Elxsi</p>
-              <p>Designed motor-control algorithms, modeled electromechanical and refrigeration systems in Simscape, and validated controllers on TI C2000 hardware. Also worked on ADAS scene detection and surface geometry.</p>
-            </div>
-          </li>
-        </ol>
-        <div class="background-grid">
-          <div class="card">
-            <h3>Toolkit</h3>
-            <dl class="toolkit">
-              <div><dt>ML &amp; vision</dt><dd>Python, PyTorch, Hugging Face, multimodal modeling, RAG, LoRA</dd></div>
-              <div><dt>Controls &amp; simulation</dt><dd>MATLAB, Simulink, Simscape, FOC, MPC, state estimation</dd></div>
-              <div><dt>Validation &amp; deployment</dt><dd>TI C2000, MIL/SIL/PIL, Docker, Git</dd></div>
-            </dl>
-          </div>
-          <div class="card">
-            <h3>Education &amp; recognition</h3>
-            <ul class="credentials" role="list">
-              <li><strong>B.E., Electronics &amp; Communication</strong><br>Nitte Meenakshi Institute of Technology, 2018</li>
-              <li><strong>AutonoME&rsquo;24 runner-up</strong><br>Autonomous driving on NVIDIA Jetson</li>
-              <li><strong>Deep Learning for NLP, Elite (Top 2%)</strong><br>NPTEL / IIT Kharagpur, 2026</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact" id="contact" aria-labelledby="contact-title">
-        <div>
-          <p class="eyebrow">04 / Contact</p>
-          <h2 id="contact-title">Let&rsquo;s connect</h2>
-          <p>Find me on LinkedIn for professional inquiries or on GitHub for public code.</p>
-        </div>
+  <main class="shell" id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="eyebrow">Senior AI/ML Engineer <span aria-hidden="true">&middot;</span> Bengaluru</p>
+        <h1 id="name">Karthik <span class="accent-text">N N</span></h1>
+        <p class="lede">I build driver-monitoring models that estimate drowsiness from video and sensor signals. My background is in designing motor controllers and validating them on embedded hardware.</p>
         <div class="actions">
-          <a class="button button-primary" href="https://www.linkedin.com/in/karthik-n-n/">LinkedIn <span aria-hidden="true">&nearr;</span></a>
-          <a class="button" href="https://github.com/karthiknn97">GitHub <span aria-hidden="true">&nearr;</span></a>
+          <a class="button button-primary" href="projects.html">View projects <span aria-hidden="true">&rarr;</span></a>
+          <a class="button" href="experience.html">Experience</a>
+          <a class="text-link" href="#contact">Get in touch</a>
         </div>
-      </section>
-    </div>
+      </div>
+      <svg class="hero-diagram" viewBox="0 0 360 360" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="signal-trace" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop stop-color="#75acff"/>
+            <stop offset="1" stop-color="#b39cff"/>
+          </linearGradient>
+        </defs>
+        <g fill="none" stroke="#313852">
+          <circle cx="180" cy="180" r="152"/>
+          <circle cx="180" cy="180" r="120"/>
+          <circle cx="180" cy="180" r="88"/>
+          <path d="M28 180h304M180 28v304M73 73l214 214M73 287L287 73" stroke-dasharray="3 7"/>
+        </g>
+        <path d="M28 195h35l24-37 33 67 34-111 34 85 24-19h37l25-45h58" fill="none" stroke="url(#signal-trace)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <g fill="#111322" stroke="#ac9fff" stroke-width="2">
+          <circle cx="87" cy="158" r="5"/>
+          <circle cx="154" cy="114" r="6"/>
+          <circle cx="274" cy="135" r="5"/>
+        </g>
+      </svg>
+    </section>
+
+    <dl class="metrics" aria-label="Selected engineering outcomes">
+      <div><dt>Years in engineering</dt><dd class="accent-text">7+</dd></div>
+      <div><dt>Driver drowsiness classes</dt><dd class="accent-text">6</dd></div>
+      <div><dt>Lower power on a PMSM platform</dt><dd class="accent-text">52%</dd></div>
+      <div><dt>Less vibration on an induction motor platform</dt><dd class="accent-text">32%</dd></div>
+    </dl>
+
+    <section class="section split" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <p class="eyebrow">Selected work</p>
+        <h2 id="work-title">Engineering for real-world systems</h2>
+        <p>Three projects across driver monitoring, data annotation, and embedded motor control.</p>
+      </div>
+      <ul class="project-list" role="list">
+        <li>
+          <a class="project-link" href="projects.html#driver-monitoring">
+            <span class="project-badge" aria-hidden="true">01</span>
+            <span><strong>Multimodal driver monitoring</strong><span>Estimating drowsiness from facial video and fatigue signals.</span></span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a class="project-link" href="projects.html#annotation">
+            <span class="project-badge" aria-hidden="true">02</span>
+            <span><strong>Automated drowsiness annotation</strong><span>Generating labels and explanations with language and vision-language models.</span></span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+        <li>
+          <a class="project-link" href="projects.html#motor-control">
+            <span class="project-badge" aria-hidden="true">03</span>
+            <span><strong>Efficient motor control</strong><span>Reducing power consumption and vibration on two motor platforms.</span></span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section split" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <p class="eyebrow">Career path</p>
+        <h2 id="experience-title">From motor control to driver monitoring</h2>
+      </div>
+      <div class="prose">
+        <p>At Tata Elxsi, I designed motor-control algorithms, modeled physical systems in Simscape, and validated controllers on TI C2000 hardware. That work taught me to test designs against physical behavior, not just simulation results.</p>
+        <p>At Mercedes-Benz Research and Development India, I apply that approach to driver drowsiness models, automated annotation, and validation tools.</p>
+        <a class="text-link" href="experience.html">See my experience <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <section class="section split" id="code" aria-labelledby="code-title">
+      <div class="section-heading">
+        <p class="eyebrow">Public repositories</p>
+        <h2 id="code-title">GitHub projects</h2>
+        <p>Personal work in MATLAB, embedded systems, and Python.</p>
+      </div>
+      <div class="panel prose">
+        <p>Explore fuzzy logic without the MATLAB toolbox, LPC2129 peripheral examples, and an early home-assistance prototype.</p>
+        <a class="text-link" href="projects.html#code">Browse public projects <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <section class="section split" id="background" aria-labelledby="background-title">
+      <div class="section-heading">
+        <p class="eyebrow">Background</p>
+        <h2 id="background-title">Education &amp; recognition</h2>
+      </div>
+      <div class="panel prose">
+        <p>I studied electronics and communication at Nitte Meenakshi Institute of Technology. I was an AutonoME&rsquo;24 runner-up and earned an Elite grade (Top 2%) in NPTEL&rsquo;s Deep Learning for NLP course.</p>
+        <a class="text-link" href="about.html#education">More about my background <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Let&rsquo;s connect</h2>
+        <p>Find me on LinkedIn for professional inquiries or on GitHub for public code.</p>
+      </div>
+      <div class="actions">
+        <a class="button button-primary" href="https://www.linkedin.com/in/karthik-n-n/">LinkedIn <span aria-hidden="true">&nearr;</span></a>
+        <a class="button" href="https://github.com/karthiknn97">GitHub <span aria-hidden="true">&nearr;</span></a>
+      </div>
+    </section>
   </main>
 
   <footer class="shell site-footer">
