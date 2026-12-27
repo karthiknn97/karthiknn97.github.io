@@ -44,17 +44,20 @@
     <section class="section" id="mbrdi" aria-labelledby="mbrdi-title">
       <figure class="panel project-diagram">
         <figcaption class="diagram-root">
-          <p class="eyebrow">Mercedes-Benz Research and Development India</p>
-          <h2 id="mbrdi-title">Driver drowsiness</h2>
+          <div>
+            <p class="eyebrow">Mercedes-Benz Research and Development India</p>
+            <h2 id="mbrdi-title">Driver drowsiness</h2>
+          </div>
+          <span class="diagram-chip" aria-hidden="true">Model workflows</span>
         </figcaption>
         <ul class="diagram-branches" role="list">
           <li>
             <h3>Production model</h3>
             <ol class="diagram-flow" role="list">
-              <li>Driver-monitoring signals</li>
-              <li>Engineered fatigue features</li>
-              <li>Multilayer perceptron (MLP)</li>
-              <li>Prediction across six Karolinska Sleepiness Scale (KSS) levels</li>
+              <li><span class="diagram-label">Input</span>Driver-monitoring signals</li>
+              <li><span class="diagram-label">Features</span>Engineered fatigue features</li>
+              <li><span class="diagram-label">Model</span>Multilayer perceptron (MLP)</li>
+              <li><span class="diagram-label">Output</span>Prediction across six KSS levels</li>
             </ol>
           </li>
           <li>
@@ -63,19 +66,21 @@
               <li>
                 <h4>RAG-enabled LLM</h4>
                 <ol class="diagram-flow" role="list">
-                  <li>Eye and blink features + relevant fatigue research</li>
-                  <li>KSS estimate with an explanation</li>
+                  <li><span class="diagram-label">Input</span>Eye and blink features</li>
+                  <li><span class="diagram-label">Grounding</span>Retrieve relevant fatigue research</li>
+                  <li><span class="diagram-label">Output</span>KSS estimate with an explanation</li>
                 </ol>
               </li>
               <li>
                 <h4>VLM fine-tuning</h4>
                 <ol class="diagram-flow" role="list">
-                  <li>Driver video + training annotations</li>
-                  <li>LoRA fine-tuning</li>
-                  <li>Observations, event timing, reasoning, and a KSS estimate</li>
+                  <li><span class="diagram-label">Input</span>Driver video and training annotations</li>
+                  <li><span class="diagram-label">Training</span>LoRA fine-tuning</li>
+                  <li><span class="diagram-label">Output</span>Observations, event timing, reasoning, and a KSS estimate</li>
                 </ol>
               </li>
             </ul>
+            <p class="diagram-key">KSS = Karolinska Sleepiness Scale</p>
           </li>
         </ul>
       </figure>
@@ -134,8 +139,11 @@
       </div>
       <figure class="panel project-diagram">
         <figcaption class="diagram-root">
-          <p class="eyebrow">Tata Elxsi</p>
-          <strong>Motor control &amp; optimization</strong>
+          <div>
+            <p class="eyebrow">Tata Elxsi</p>
+            <strong class="diagram-title">Motor control &amp; optimization</strong>
+          </div>
+          <span class="diagram-chip" aria-hidden="true">Controller outcomes</span>
         </figcaption>
         <ul class="diagram-branches" role="list">
           <li>
@@ -143,8 +151,8 @@
             <ul class="diagram-paths" role="list">
               <li>
                 <h4>Optimized V/f control</h4>
-                <ul class="diagram-results">
-                  <li><strong>32% less vibration</strong></li>
+                <ul class="diagram-results" role="list">
+                  <li><strong>32%</strong> less vibration</li>
                 </ul>
               </li>
             </ul>
@@ -154,16 +162,16 @@
             <ul class="diagram-paths" role="list">
               <li>
                 <h4>Field-oriented control (FOC)</h4>
-                <ul class="diagram-results">
-                  <li><strong>52% lower power consumption</strong></li>
-                  <li><strong>28% lower PCB assembly temperature rise</strong></li>
-                  <li>Replaced the vibration safety switch with an ML model that detects vibration levels.</li>
+                <ul class="diagram-results" role="list">
+                  <li><strong>52%</strong> lower power consumption</li>
+                  <li><strong>28%</strong> lower PCB assembly temperature rise</li>
                 </ul>
+                <p class="diagram-note"><span class="diagram-label">ML vibration detection</span>Replaced the vibration safety switch with an ML model that detects vibration levels.</p>
               </li>
               <li>
                 <h4>Model predictive control (MPC)</h4>
-                <ul class="diagram-results">
-                  <li><strong>50% better tracking performance</strong> versus the FOC baseline</li>
+                <ul class="diagram-results" role="list">
+                  <li><strong>50%</strong> better tracking performance versus the FOC baseline</li>
                 </ul>
               </li>
             </ul>
