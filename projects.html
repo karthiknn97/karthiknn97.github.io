@@ -34,12 +34,52 @@
       <h1>Selected <span class="accent-text">engineering work</span></h1>
       <p class="lede">What I built, how I approached it, and which results came from which system. Public code is listed separately.</p>
       <nav class="actions" aria-label="On this page">
-        <a class="button" href="#driver-monitoring">Driver monitoring</a>
+        <a class="button" href="#mbrdi">Drowsiness overview</a>
         <a class="button" href="#annotation">Annotation</a>
         <a class="button" href="#motor-control">Motor control</a>
         <a class="text-link" href="#code">Public code <span aria-hidden="true">&darr;</span></a>
       </nav>
     </header>
+
+    <section class="section" id="mbrdi" aria-labelledby="mbrdi-title">
+      <figure class="panel project-diagram">
+        <figcaption class="diagram-root">
+          <p class="eyebrow">Mercedes-Benz Research and Development India</p>
+          <h2 id="mbrdi-title">Driver drowsiness</h2>
+        </figcaption>
+        <ul class="diagram-branches" role="list">
+          <li>
+            <h3>Production model</h3>
+            <ol class="diagram-flow" role="list">
+              <li>Driver-monitoring signals</li>
+              <li>Engineered fatigue features</li>
+              <li>Multilayer perceptron (MLP)</li>
+              <li>Prediction across six Karolinska Sleepiness Scale (KSS) levels</li>
+            </ol>
+          </li>
+          <li>
+            <h3>Auto-annotation / ground-truth support</h3>
+            <ul class="diagram-paths" role="list">
+              <li>
+                <h4>RAG-enabled LLM</h4>
+                <ol class="diagram-flow" role="list">
+                  <li>Eye and blink features + relevant fatigue research</li>
+                  <li>KSS estimate with an explanation</li>
+                </ol>
+              </li>
+              <li>
+                <h4>VLM fine-tuning</h4>
+                <ol class="diagram-flow" role="list">
+                  <li>Driver video + training annotations</li>
+                  <li>LoRA fine-tuning</li>
+                  <li>Observations, event timing, reasoning, and a KSS estimate</li>
+                </ol>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </figure>
+    </section>
 
     <section class="section case-study" id="driver-monitoring" aria-labelledby="driver-title">
       <div class="section-heading case-heading">
@@ -60,14 +100,6 @@
           <p>KSS drowsiness classes used for prediction</p>
         </aside>
       </div>
-      <div class="panel workflow">
-        <h3>Video assessment workflow</h3>
-        <ol class="steps" role="list">
-          <li><span>01 / Inputs</span>Driver video</li>
-          <li><span>02 / Modeling</span>Vision-language model fine-tuned with LoRA</li>
-          <li><span>03 / Output</span>Observations, event timing, reasoning, and a KSS estimate</li>
-        </ol>
-      </div>
       <details class="project-note">
         <summary>Earlier approaches: numerical features and video</summary>
         <p>I developed a classifier using engineered fatigue features and a separate spatiotemporal CNN plus MLP that combined facial video with numerical inputs. The vision-language model addresses additional tasks such as describing observations and identifying when events occur.</p>
@@ -86,14 +118,6 @@
         <p>I built a retrieval-augmented generation (RAG) pipeline that estimated KSS drowsiness classes from eye and blink features. To ground its explanations, the system retrieved relevant research on eyelid closure, blink dynamics, and microsleep. I evaluated the contribution of retrieval by comparing results with and without it.</p>
         <ul class="tags" role="list"><li>RAG</li><li>Literature retrieval</li><li>Eye tracking</li><li>Auto-annotation</li></ul>
       </div>
-      <div class="panel workflow">
-        <h3>Retrieval-grounded assessment workflow</h3>
-        <ol class="steps" role="list">
-          <li><span>01 / Inputs</span>Numerical eye and blink features</li>
-          <li><span>02 / Retrieval</span>Relevant evidence from fatigue research</li>
-          <li><span>03 / Output</span>KSS drowsiness class and an explanation</li>
-        </ol>
-      </div>
       <details class="project-note">
         <summary>How blink signals support annotation</summary>
         <p>In a separate workflow, I used blink-detector outputs to generate observation labels for video windows. I also built tools for annotating KSS scores and the timing of events.</p>
@@ -108,24 +132,47 @@
           <h2 id="motor-title">Predictive control &amp; motor optimization</h2>
         </div>
       </div>
-      <div class="case-content">
-        <div class="prose">
-          <p>I formulated permanent-magnet synchronous motor (PMSM) control as a receding-horizon optimization problem and built a model predictive controller (MPC). I evaluated tracking and harmonic distortion against a field-oriented control (FOC) baseline.</p>
-          <p>In separate projects, I implemented FOC to reduce PMSM power consumption and tuned voltage-to-frequency (V/f) control to reduce induction motor vibration. I validated control algorithms on TI C2000 hardware.</p>
-          <ul class="tags" role="list"><li>MATLAB</li><li>Simulink</li><li>MPC</li><li>FOC</li><li>TI C2000</li></ul>
-        </div>
-        <aside class="panel outcome" aria-label="Motor-control results">
-          <strong class="accent-text">52%</strong><p>Lower power consumption on the PMSM platform</p>
-          <strong class="accent-text">32%</strong><p>Less vibration on the induction motor platform</p>
-        </aside>
-      </div>
-      <div class="panel workflow">
-        <h3>Controls development workflow</h3>
-        <ol class="steps" role="list">
-          <li><span>01 / Model</span>Represent the motor and plant in simulation</li>
-          <li><span>02 / Design</span>Optimize the control strategy for the platform</li>
-          <li><span>03 / Validate</span>Test control algorithms on embedded hardware</li>
-        </ol>
+      <figure class="panel project-diagram">
+        <figcaption class="diagram-root">
+          <p class="eyebrow">Tata Elxsi</p>
+          <strong>Motor control &amp; optimization</strong>
+        </figcaption>
+        <ul class="diagram-branches" role="list">
+          <li>
+            <h3>Induction motor</h3>
+            <ul class="diagram-paths" role="list">
+              <li>
+                <h4>Optimized V/f control</h4>
+                <ul class="diagram-results">
+                  <li><strong>32% less vibration</strong></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li>
+            <h3>Permanent-magnet synchronous motor (PMSM)</h3>
+            <ul class="diagram-paths" role="list">
+              <li>
+                <h4>Field-oriented control (FOC)</h4>
+                <ul class="diagram-results">
+                  <li><strong>52% lower power consumption</strong></li>
+                  <li><strong>28% lower PCB assembly temperature rise</strong></li>
+                  <li>Replaced the vibration safety switch with an ML model that detects vibration levels.</li>
+                </ul>
+              </li>
+              <li>
+                <h4>Model predictive control (MPC)</h4>
+                <ul class="diagram-results">
+                  <li><strong>50% better tracking performance</strong> versus the FOC baseline</li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </figure>
+      <div class="prose">
+        <p>I formulated PMSM control as a receding-horizon optimization problem and evaluated controller tracking and harmonic distortion against an FOC baseline. I validated control algorithms on TI C2000 hardware.</p>
+        <ul class="tags" role="list"><li>MATLAB</li><li>Simulink</li><li>MPC</li><li>FOC</li><li>TI C2000</li></ul>
       </div>
     </section>
 
