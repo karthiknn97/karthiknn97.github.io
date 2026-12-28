@@ -121,6 +121,14 @@ a { color: inherit; text-underline-offset: .24em; }
   font-size: .875rem;
 }
 
+.award-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .75rem;
+}
+
+.award-photos .project-photo { margin-top: 0; }
+
 .eyebrow, .project-badge {
   font: 650 .77rem/1.45 var(--mono);
   letter-spacing: .075em;
