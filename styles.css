@@ -99,9 +99,26 @@ a { color: inherit; text-underline-offset: .24em; }
   padding-block: clamp(3rem, 9vw, 7rem) clamp(2.5rem, 6vw, 4.75rem);
 }
 
-.hero-diagram {
+.hero-portrait {
   justify-self: center;
-  width: min(100%, 22rem);
+  width: min(100%, 20rem);
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 1.5rem;
+}
+
+.project-photo { margin-inline: 0; margin-bottom: 0; }
+
+.project-photo img {
+  display: block;
+  width: min(100%, 480px);
+  height: auto;
+  border-radius: .75rem;
+}
+
+.project-photo figcaption {
+  color: var(--muted);
+  font-size: .875rem;
 }
 
 .eyebrow, .project-badge {
@@ -494,7 +511,7 @@ h3 { font-size: 1.17rem; line-height: 1.3; }
   .header-layout { grid-template-columns: 1fr auto; }
   .header-layout nav { grid-column: 1 / -1; grid-row: 2; }
   .hero { grid-template-columns: 1fr; }
-  .hero-diagram { display: none; }
+  .hero-portrait { grid-row: 1; justify-self: start; width: 9rem; }
   .split { grid-template-columns: 1fr; }
   .diagram-paths > li { grid-template-columns: minmax(0, 1fr); }
   .diagram-note { grid-column: auto; }

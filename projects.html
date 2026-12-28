@@ -37,6 +37,7 @@
         <a class="button" href="#mbrdi">Drowsiness overview</a>
         <a class="button" href="#annotation">Annotation</a>
         <a class="button" href="#motor-control">Motor control</a>
+        <a class="button" href="#automation">Automation</a>
         <a class="text-link" href="#code">Public code <span aria-hidden="true">&darr;</span></a>
       </nav>
     </header>
@@ -153,6 +154,7 @@
                 <h4>Optimized V/f control</h4>
                 <ul class="diagram-results" role="list">
                   <li><strong>32%</strong> less vibration</li>
+                  <li><strong>22%</strong> lower energy consumption</li>
                 </ul>
               </li>
             </ul>
@@ -166,7 +168,7 @@
                   <li><strong>52%</strong> lower power consumption</li>
                   <li><strong>28%</strong> lower PCB assembly temperature rise</li>
                 </ul>
-                <p class="diagram-note"><span class="diagram-label">ML vibration detection</span>Replaced the vibration safety switch with an ML model that detects vibration levels.</p>
+                <p class="diagram-note"><span class="diagram-label">ML vibration detection</span>Replaced the vibration safety switch with an ML model that detects vibration levels from stator-current signals.</p>
               </li>
               <li>
                 <h4>Model predictive control (MPC)</h4>
@@ -180,8 +182,33 @@
       </figure>
       <div class="prose">
         <p>I formulated PMSM control as a receding-horizon optimization problem and evaluated controller tracking and harmonic distortion against an FOC baseline. I validated control algorithms on TI C2000 hardware.</p>
+        <p>I also modeled a refrigeration system and its compressor motor control in Simscape.</p>
         <ul class="tags" role="list"><li>MATLAB</li><li>Simulink</li><li>MPC</li><li>FOC</li><li>TI C2000</li></ul>
       </div>
+    </section>
+
+    <section class="section split" id="automation" aria-labelledby="automation-title">
+      <div class="section-heading">
+        <p class="eyebrow">Mercedes-Benz Research and Development India</p>
+        <h2 id="automation-title">Engineering automation</h2>
+      </div>
+      <div class="panel prose">
+        <p>I built an automated testing framework for MATLAB App Designer tools used in driver-monitoring development and validation. The framework saved <strong>250+ person-days</strong> of engineering effort.</p>
+      </div>
+    </section>
+
+    <section class="section split" id="student-formula" aria-labelledby="student-formula-title">
+      <div class="section-heading">
+        <p class="eyebrow">Early engineering</p>
+        <h2 id="student-formula-title">SUPRA SAEINDIA Student Formula</h2>
+      </div>
+      <article class="panel prose">
+        <p>As the student team&rsquo;s electrical lead, I built the KTM 390 engine wiring harness to SAE rules and prototyped throttle-by-wire.</p>
+        <figure class="project-photo prose">
+          <img src="student-formula-2017.jpg" width="480" height="320" loading="lazy" alt="Blue student-built Formula car on track in front of the grandstand">
+          <figcaption>Our Nitte Meenakshi Institute of Technology team&rsquo;s car at Buddh International Circuit, SUPRA SAEINDIA 2017.</figcaption>
+        </figure>
+      </article>
     </section>
 
     <section class="section" id="code" aria-labelledby="code-title">
