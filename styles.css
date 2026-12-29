@@ -109,7 +109,7 @@ a { color: inherit; text-underline-offset: .24em; }
 
 .project-photo { margin-inline: 0; margin-bottom: 0; }
 
-.project-photo img {
+.project-photo :is(img, video) {
   display: block;
   width: min(100%, 480px);
   height: auto;
