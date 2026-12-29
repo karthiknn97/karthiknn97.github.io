@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b0c13">
   <title>Experience | Karthik N N</title>
-  <meta name="description" content="Karthik N N's engineering experience at Mercedes-Benz Research and Development India and Tata Elxsi.">
+  <meta name="description" content="Karthik N N's work in driver-monitoring AI, model-based motor control, and student motorsport engineering.">
   <link rel="canonical" href="https://karthiknn97.github.io/experience.html">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -41,11 +41,14 @@
         <div class="prose">
           <h2>Senior AI/ML Engineer</h2>
           <p class="organization">Mercedes-Benz Research and Development India</p>
+          <p>I develop driver-monitoring models and validation tools for ATTENTION ASSIST.</p>
           <ul class="contributions">
-            <li>Fine-tune vision-language models with LoRA for drowsiness assessment, observation extraction, and temporal event grounding.</li>
-            <li>Build retrieval-grounded language models for explainable KSS assessment and automate observation labeling from blink signals.</li>
-            <li>Engineer event-based fatigue features and evaluate numerical and video-based classifiers.</li>
-            <li>Built a wavelet- and LSTM-based blink detector, annotation tools, and an automated app-testing framework.</li>
+            <li>Led fatigue-feature engineering and used correlation analysis and mRMR to select features for six-level Karolinska Sleepiness Scale (KSS) prediction. Built an MLP classifier from numerical features and a separate spatiotemporal CNN + MLP classifier that also used facial video.</li>
+            <li>Built a retrieval-augmented generation (RAG) pipeline that estimated KSS from eye and blink features and grounded its explanations in fatigue research.</li>
+            <li>Built a vision-language pipeline to automate dataset annotation. Fine-tuned models with LoRA to describe observations, locate events in time, explain assessments, and predict KSS from driver video.</li>
+            <li>Developed a wavelet&ndash;LSTM blink detector that achieved <strong>95% accuracy</strong> on eye-tracking data.</li>
+            <li>Trained an autoencoder for image compression and evaluated reconstructed images using structural similarity (SSIM).</li>
+            <li>Built MATLAB App Designer tools and automated app testing, saving <strong>250+ person-days</strong>. Automated KPI reporting and visualization with MATLAB and Power BI.</li>
           </ul>
           <a class="text-link" href="projects.html#driver-monitoring">See the driver-monitoring case study <span aria-hidden="true">&rarr;</span></a>
         </div>
@@ -56,8 +59,11 @@
           <h2>Senior Engineer &ndash; Model-Based Design</h2>
           <p class="organization">Tata Elxsi &middot; Controls, Optimization &amp; Simulation</p>
           <ul class="contributions">
-            <li>Designed a model predictive controller for a permanent-magnet synchronous motor and compared tracking and harmonic distortion with a field-oriented control baseline.</li>
-            <li>Reduced PMSM power consumption with field-oriented control and detected vibration levels from stator currents.</li>
+            <li>Implemented field-oriented control (FOC) for a permanent-magnet synchronous motor (PMSM) washing-machine platform, cutting power consumption by <strong>52%</strong> and PCB assembly temperature rise by <strong>28%</strong>.</li>
+            <li>Implemented sensorless FOC using flux and sliding-mode observers and an extended Kalman filter. Tuned the current and speed PI loops with modulus optimum and symmetrical optimum, respectively.</li>
+            <li>Designed a model predictive controller that improved tracking by <strong>50%</strong> and reduced total harmonic distortion versus the FOC baseline.</li>
+            <li>Developed a controlled braking strategy that shortened braking time while limiting the rise in DC bus voltage and stator current.</li>
+            <li>Replaced the vibration safety switch with an ML classifier that detected vibration levels from features extracted from stator-current signals.</li>
           </ul>
           <a class="text-link" href="projects.html#motor-control">See the motor-control case study <span aria-hidden="true">&rarr;</span></a>
         </div>
@@ -68,12 +74,41 @@
           <h2>Engineer &ndash; Model-Based Design</h2>
           <p class="organization">Tata Elxsi &middot; Controls, Optimization &amp; Simulation</p>
           <ul class="contributions">
-            <li>Built a physics-based washing machine model in Simscape Multibody and calibrated it against experimental results.</li>
-            <li>Optimized V/f control to reduce induction-motor vibration and energy use, then validated the controller on TI C2000 hardware.</li>
+            <li>Built a top-load washing-machine model in Simscape Multibody from CAD geometry, defining joints for the required degrees of freedom.</li>
+            <li>Calibrated the model against experiments by estimating viscous and Coulomb friction coefficients using design of experiments and sensitivity analysis.</li>
+            <li>Optimized V/f control for the induction motor, reducing washing-machine vibration by <strong>32%</strong> and energy consumption by <strong>22%</strong>.</li>
+            <li>Validated control algorithms on TI C2000 hardware through rapid control prototyping with Simulink Coder and Embedded Coder.</li>
           </ul>
+          <a class="text-link" href="projects.html#washing-machine-demo">Watch the washing-machine simulation <span aria-hidden="true">&rarr;</span></a>
         </div>
       </li>
     </ol>
+
+    <section class="section" id="student-leadership" aria-labelledby="student-leadership-title">
+      <div class="section-heading">
+        <p class="eyebrow">Early engineering</p>
+        <h2 id="student-leadership-title">Student engineering leadership</h2>
+      </div>
+      <ol class="timeline" role="list" aria-label="Student engineering roles">
+        <li class="timeline-entry">
+          <p class="eyebrow"><time datetime="2017-07">Jul 2017</time> &ndash; <time datetime="2018-02">Feb 2018</time> <span class="location">Bengaluru, India</span></p>
+          <div class="prose">
+            <h3>Lead Electrical Engineer</h3>
+            <p class="organization">Rally Car Design Challenge (RCDC)</p>
+            <p>Built the Maruti 800 engine wiring harness from scratch to meet the competition rulebook.</p>
+          </div>
+        </li>
+        <li class="timeline-entry">
+          <p class="eyebrow"><time datetime="2015-07">Jul 2015</time> &ndash; <time datetime="2017-06">Jun 2017</time> <span class="location">Bengaluru, India</span></p>
+          <div class="prose">
+            <h3>Lead Electrical Engineer</h3>
+            <p class="organization">SUPRA SAEINDIA Student Formula</p>
+            <p>Built the KTM 390 engine wiring harness to SAE rules and fitted a dual throttle-body setup to accommodate the air restrictor. Prototyped throttle-by-wire and built solenoid-actuated paddle shifters.</p>
+            <a class="text-link" href="projects.html#student-formula">See the Student Formula project <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </li>
+      </ol>
+    </section>
   </main>
 
   <footer class="shell site-footer">
